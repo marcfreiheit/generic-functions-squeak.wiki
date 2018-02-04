@@ -1,0 +1,1 @@
+* Check execution time of my implementation compared to normal invocations
